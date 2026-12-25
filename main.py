@@ -1,0 +1,1 @@
+print("Mayo both outer sides of sourdough, fill with grated sharp cheddar and Gruy\u00e8re plus a whisper of Dijon, cook low in a dry pan 4 minutes per side pressing gently, rest 1 minute so the pull sets.")
